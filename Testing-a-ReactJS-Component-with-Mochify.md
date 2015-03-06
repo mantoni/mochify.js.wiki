@@ -96,7 +96,8 @@ The React component below has been simplified for demonstration purposes (it act
 
             TestUtils.SimulateNative.click(button);
 
-            assert.equal(div.querySelector('div.message').textContent, 'Hello Mr Foo');
+            assert.equal(div.querySelector('div.message').textContent, 
+              'Hello Mr Foo');
           });
 
         });
