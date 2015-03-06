@@ -54,6 +54,8 @@ The React component below has been simplified for demonstration purposes (it act
 
 ### Test case
 
+The tests show how to test whether an element is present, has the correct contents and it also shows how to use the [React.addons](http://facebook.github.io/react/docs/addons.html), specifically the [TestUtils](http://facebook.github.io/react/docs/test-utils.html) to simulate user interactions such as clicks.
+
         'use strict';
 
         var React = require('react/addons');
@@ -105,7 +107,7 @@ The React component below has been simplified for demonstration purposes (it act
 
 ### package.json
 
-The package.json shows the required dependencies to make the tests for this example work. I have checked that the versions are up to date as of writing.
+The package.json shows the **required dependencies** to make the tests for this example work. I have checked that the versions are up to date as of writing.
 
         {
           "name": "hello-react",
